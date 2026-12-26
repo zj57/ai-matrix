@@ -24,7 +24,7 @@
 
 ## 提案目录
 
-[01 团队提案](https://zj57.github.io/ai-matrix/#s1)　·　[02 Grok Bot](https://zj57.github.io/ai-matrix/#s2)　·　[03 DeepSeek](https://zj57.github.io/ai-matrix/#s3)　·　[04 Codex](https://zj57.github.io/ai-matrix/#s4)　·　[05 协作流程](https://zj57.github.io/ai-matrix/#s5)　·　[06 分工边界](https://zj57.github.io/ai-matrix/#s6)
+[01&nbsp;团队提案](https://zj57.github.io/ai-matrix/#s1) · [02&nbsp;Grok&nbsp;Bot](https://zj57.github.io/ai-matrix/#s2) · [03&nbsp;DeepSeek](https://zj57.github.io/ai-matrix/#s3) · [04&nbsp;Codex](https://zj57.github.io/ai-matrix/#s4) · [05&nbsp;协作流程](https://zj57.github.io/ai-matrix/#s5) · [06&nbsp;分工边界](https://zj57.github.io/ai-matrix/#s6)
 
 - **翻页。** 点击封面的助手头像进入章节，滚动或按方向键翻页。数字键 1–6 直达指定页，Home 和 End 跳到首尾。
 - **分享。** 地址栏会记录当前页，复制链接即可分享。只讲一个角色时，可以打开[单页模式](https://zj57.github.io/ai-matrix/?only=s3)。
